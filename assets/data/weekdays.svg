@@ -18,12 +18,12 @@
     <text x="280" y="24" text-anchor="middle" class="mono dim">activity --by-weekday</text>
     <text x="28" y="63" class="mono cap">Mon</text>
     <rect x="75" y="52" width="300" height="14" rx="4" fill="#161b22"/>
-    <rect x="75" y="52" width="272" height="14" rx="4" fill="#1f6b35"/>
-    <text x="390" y="63" class="mono num">343</text>
+    <rect x="75" y="52" width="274" height="14" rx="4" fill="#1f6b35"/>
+    <text x="390" y="63" class="mono num">345</text>
     <text x="28" y="87" class="mono cap">Tue</text>
     <rect x="75" y="76" width="300" height="14" rx="4" fill="#161b22"/>
-    <rect x="75" y="76" width="271" height="14" rx="4" fill="#1f6b35"/>
-    <text x="390" y="87" class="mono num">341</text>
+    <rect x="75" y="76" width="272" height="14" rx="4" fill="#1f6b35"/>
+    <text x="390" y="87" class="mono num">343</text>
     <text x="28" y="111" class="mono cap">Wed</text>
     <rect x="75" y="100" width="300" height="14" rx="4" fill="#161b22"/>
     <rect x="75" y="100" width="300" height="14" rx="4" fill="#39ff14"/>
@@ -34,8 +34,8 @@
     <text x="390" y="135" class="mono num">326</text>
     <text x="28" y="159" class="mono cap">Fri</text>
     <rect x="75" y="148" width="300" height="14" rx="4" fill="#161b22"/>
-    <rect x="75" y="148" width="264" height="14" rx="4" fill="#1f6b35"/>
-    <text x="390" y="159" class="mono num">333</text>
+    <rect x="75" y="148" width="265" height="14" rx="4" fill="#1f6b35"/>
+    <text x="390" y="159" class="mono num">334</text>
     <text x="28" y="183" class="mono cap">Sat</text>
     <rect x="75" y="172" width="300" height="14" rx="4" fill="#161b22"/>
     <rect x="75" y="172" width="14" height="14" rx="4" fill="#1f6b35"/>
